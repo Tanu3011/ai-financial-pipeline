@@ -1,0 +1,12 @@
+txn_id,date,account_id,account_holder,account_type,category,amount,currency,status
+TXN001,2026-12-01,ACC_101,Aarav Sharma,Institutional,Equities,25000.00,INR,COMPLETED
+TXN002,2026-12-01,ACC_102,Priya Nair,Retail,Mutual Funds,12000.00,INR,completed
+TXN002,2026-12-01,ACC_102,Priya Nair,Retail,Mutual Funds,12000.00,INR,completed
+TXN003,2026-12-02,ACC_101,Aarav Sharma,Institutional,Fixed Deposit,-5000.00,INR,FAILED
+TXN004,2026/12/03,ACC_103,Rohan Mehta,Corporate,equities,400.00,USD,COMPLETED
+TXN005,2026-12-04,ACC_104,Sneha Kulkarni,Retail,,15000.00,INR,COMPLETED
+TXN006,2026-12-05,ACC_102,Priya Nair,Retail,Bonds,14000.00,INR,COMPLETED
+TXN007,2026-12-06,ACC_101,Aarav Sharma,Institutional,Equities,28000.00,INR,COMPLETED
+TXN008,invalid_date,ACC_105,Vikram Rao,Retail,Bonds,9000.00,INR,COMPLETED
+TXN009,2026-12-07,ACC_102,Priya Nair,Retail,Equities,450000.00,INR,COMPLETED
+TXN010,2026-12-08,ACC_103,Rohan Mehta,Corporate,Bonds,1200.00,USD,COMPLETED

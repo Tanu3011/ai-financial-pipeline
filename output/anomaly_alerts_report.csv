@@ -1,0 +1,2 @@
+txn_id,account_holder,account_type,amount_inr,normal_avg_inr,reason
+TXN009,Priya Nair,Retail,450000.0,14000.0,"Spike detected: INR 450,000.00 is >3x account median (INR 14,000.00)"

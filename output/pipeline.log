@@ -1,0 +1,12 @@
+2026-12-16 12:20:53,696 - WARNING - API unreachable (HTTPSConnectionPool(host='open.er-api.com', port=443): Max retries exceeded with url: /v6/latest/USD (Caused by NameResolutionError("HTTPSConnection(host='open.er-api.com', port=443): Failed to resolve 'open.er-api.com' ([Errno -3] Temporary failure in name resolution)"))). Using fallback USD/INR rate: 84.5
+2026-12-16 12:20:53,711 - INFO - ETL cleaned records: 11 raw -> 7 valid.
+2026-12-16 12:20:53,716 - INFO - Loaded normalized records into SQLite database.
+2026-12-16 12:20:53,720 - INFO - Anomaly detection completed: 1 alert(s) logged.
+2026-12-16 17:52:11,663 - INFO - Fetched live USD/INR exchange rate: 92.078227
+2026-12-16 17:52:11,691 - INFO - ETL cleaned records: 11 raw -> 7 valid.
+2026-12-16 17:52:11,781 - INFO - Loaded normalized records into SQLite database.
+2026-12-16 17:52:11,864 - INFO - Anomaly detection completed: 1 alert(s) logged.
+2026-12-16 18:21:24,614 - INFO - Fetched live USD/INR exchange rate: 92.078227
+2026-12-16 18:21:24,625 - INFO - ETL cleaned records: 11 raw -> 7 valid.
+2026-12-16 18:21:25,230 - INFO - Loaded normalized records into SQLite database.
+2026-12-16 18:21:25,332 - INFO - Anomaly detection completed: 1 alert(s) logged.

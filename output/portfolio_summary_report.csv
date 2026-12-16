@@ -1,0 +1,7 @@
+account_type,category,txn_count,total_volume_inr,avg_ticket_inr
+Retail,Equities,1,450000.0,450000.0
+Corporate,Bonds,1,110493.87,110493.87
+Institutional,Equities,2,53000.0,26500.0
+Retail,Uncategorized,1,15000.0,15000.0
+Retail,Bonds,1,14000.0,14000.0
+Retail,Mutual Funds,1,12000.0,12000.0
